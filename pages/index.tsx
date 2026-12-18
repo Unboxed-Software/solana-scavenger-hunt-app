@@ -4,7 +4,7 @@ import { useEffect, useRef, useState } from "react"
 import { createQRCode } from "../utils/createQrCode/simpleTransfer"
 import { checkTransaction } from "../utils/checkTransaction"
 
-export default function SimpleTransferQrCodePage() {
+export default function SimpleTransferQRCodePage() {
   // Create a ref to the QR code element and a state variable for the reference
   const qrRef = useRef<HTMLDivElement>(null)
   const [reference, setReference] = useState(Keypair.generate().publicKey)
